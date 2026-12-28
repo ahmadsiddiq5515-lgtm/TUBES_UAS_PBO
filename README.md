@@ -1,5 +1,5 @@
 # TITIK KOPI 
-
+"Installer Windows (.exe) tersedia pada tab Releases di sebelah kanan"
 Aplikasi kasir desktop Windows berbasis Python, Tkinter, dan SQLite. Seluruh antarmuka menggunakan Bahasa Indonesia.
 
 ## Cara menjalankan
